@@ -1,0 +1,2 @@
+# SampleMacOS26OnXcodeCloud
+Xcode CloudのmacOS 26.0環境でCocoaPodsが使えるかどうか調査する
